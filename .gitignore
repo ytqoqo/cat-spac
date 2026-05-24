@@ -1,0 +1,29 @@
+# 视频文件（体积过大，不适合Git）
+06_视频/
+历史版本/
+
+# 环境变量（含 API Key）
+.env
+
+# Node
+node_modules/
+package.json
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 生成的图片
+generated_*.png
+generated_*.jpg
+generated_*.webp
+
+# 临时文件
+tmp_*.json
+/tmp/
+
+# IDE
+.vscode/
+.idea/
